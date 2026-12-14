@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market — Whitelet</title>
+<style>
+  body { margin: 0; font-family: Tahoma, Geneva, sans-serif; display: flex; background: #f9f9fb; }
+  .sidebar { width: 220px; height: 100vh; background: #fff; outline: 10px solid rgba(0, 0, 0, 0.1); padding: 20px 15px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; }
+  .logo { font-size: 28px; font-weight: 900; text-align: center; margin-bottom: 15px; }
+  .nav-btn { color: #000; background: #fff; border: 2px solid #e0e0e5; box-shadow: 0 3px 0 #d0d0d5; text-decoration: none; font-weight: bold; padding: 12px 15px; border-radius: 10px; text-align: center; }
+  .active { border-color: #111; box-shadow: 0 2px 0 #555; transform: translateY(1px); }
+
+  .main { padding: 40px; display: flex; gap: 20px; align-items: flex-start; }
+  .pack { width: 12; background: #fff; border: 2px solid #111; border-radius: 14px; box-shadow: 0 5px 0 #111; padding: 20px 15px; text-align: center; }
+  .pack-icon { font-size: 48px; margin: 10px 0; }
+  .pack-title { font-weight: 900; font-size: 18px; margin-bottom: 12px; }
+  .buy-btn { width: 100%; background: #e0e0e5; color: #777; border: 2px solid #ccc; box-shadow: 0 3px 0 #bbb; border-radius: 8px; padding: 8px; font-weight: bold; font-family: inherit; cursor: not-allowed; }
+</style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="logo">Whitelet</div>
+    <a href="#" class="nav-btn active">Market</a>
+  </div>
+
+  <div class="main">
+    <div class="pack">
+      <div class="pack-icon">?</div>
+      <div class="pack-title">Pack 1</div>
+      <button class="buy-btn" disabled>Coming Soon</button>
+    </div>
+  </div>
+
+  <img src="https://i.yourimageshare.com/Ygm9unkIBd.png" style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 200px;">
+</body>
+</html>
